@@ -13,8 +13,9 @@
     "react-dom": "^19.2.1",
     "@google/genai": "^1.32.0",
     "@react-three/fiber": "^9.4.2",
-    "three": "^0.182.0",
+    "three": "^0.187.0",
     "@react-three/drei": "^10.7.7",
+    "threejs-tree-gen": "github:h3551/ProcThreeTree",
     "lucide-react": "^0.559.0"
   },
   "devDependencies": {
